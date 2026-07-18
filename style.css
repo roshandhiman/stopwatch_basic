@@ -1,0 +1,87 @@
+body{
+    background-color: wheat;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background: blur;
+    border: 2px solid black;;
+    border-radius: 20px;
+    box-shadow: 0px 10px 20px black;
+
+}
+h1{
+    font-family: orbitron;
+    font-size: 70px;
+
+}
+.display{
+    font-size: 80px;
+    
+}
+.btn{
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+}
+.start{
+    padding: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    color: white;
+    background-color: black;
+    border: none;
+    width: 120px;
+    font-size: 120%;
+    border-radius: 20px;
+    border: 2px solid transparent;
+}
+.stop{
+    padding: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    color: white;
+    background-color: black;
+    border: none;
+    width: 120px;
+    font-size: 120%;
+    border-radius: 20px;
+    border: 2px solid transparent;
+}
+.reset{
+    padding: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    color: white;
+    background-color: black;
+    border: none;
+    width: 120px;
+    font-size: 120%;
+    border-radius: 20px;
+    border: 2px solid transparent;
+}
+.start:hover{
+    background-color: white;
+    color: black;
+    border:2px solid black; 
+}
+.stop:hover{
+    background-color: white;
+    color: black;
+    border:2px solid black;
+}
+.reset:hover{background-color: white;
+    color: black;
+    border:2px solid black;
+}
